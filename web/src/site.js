@@ -27,7 +27,7 @@ export const pages = {
   },
   '/statement': {
     title: 'User Agreement — UofT Tools',
-    description: 'User agreement for UofT Tools: unofficial status, data use, acceptable use, disclaimer of warranty, governing law and the MIT license of the source code.',
+    description: 'User agreement for UofT Tools: unofficial status, data use, acceptable use, disclaimer of warranty, governing law and the MIT NC license of the source code.',
     crumb: 'User Agreement',
   },
 }

@@ -60,6 +60,6 @@ The Planner has three sections: choose a home campus and programs, build a cours
 
 Copyright (c) 2026 contributors to UofT-Tools.
 
-The project's original source code, including the code used to build and run the tools, is licensed under the [MIT License](LICENSE) (`MIT`). See [`LICENSE`](LICENSE) for the complete terms.
+The project's original source code, including the code used to build and run the tools, is licensed under the [MIT NC License](LICENSE). See [`LICENSE`](LICENSE) for the complete terms.
 
 University of Toronto academic information and other source material are not covered by this license. In particular, the calendar feeds and the course, program, and timetable data in `data/` are derived from University of Toronto websites. This project does not claim ownership of those materials or grant rights to them. Academic information and planning suggestions are intended for personal reference, not as official university advice or services. These source materials are separate from the project's original source code license; this intended-use statement applies to those materials and suggestions only. Dependencies remain subject to their own licenses.
