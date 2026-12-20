@@ -53,7 +53,7 @@ const sections = [
       },
       {
         q: 'Is the project free to use?',
-        a: `<p>There are no accounts or fees to use this hosted site. The project&rsquo;s original source code is licensed under the <a href="https://github.com/lsy-404/UofT-Tools/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT NC License</a>, which permits commercial use under its terms. University academic information and planning suggestions are provided for personal reference and are separate from the project source code license.</p>`,
+        a: `<p>There are no accounts or fees to use this hosted site. The project&rsquo;s original source code is licensed under the <a href="https://github.com/lsy-404/UofT-Tools/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>, which permits commercial use under its terms. University academic information and planning suggestions are provided for personal reference and are separate from the project source code license.</p>`,
       },
     ],
   },
